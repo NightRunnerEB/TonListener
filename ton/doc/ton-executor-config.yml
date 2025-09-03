@@ -1,0 +1,5 @@
+highload_wallet_address: "EQAVqs3IHq_BaRmxFzspZ4alHeUqZyvD2rZddUIizXfrPLNO"
+endpoint_address: "EQDG1mEflOsaOlirdOWz77vDdr1_atZ3Zje-EL-AdEvf31qk"
+ton_custom_config: "extensions/ton/doc/custom_ton_config.json"
+default_tx_price_nton: 300000000
+chain_id: 100004503599627370496

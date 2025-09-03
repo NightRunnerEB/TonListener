@@ -1,0 +1,7 @@
+endpoint_address: "EQDG1mEflOsaOlirdOWz77vDdr1_atZ3Zje-EL-AdEvf31qk"
+block_number: 45094310
+ton_custom_config: "extensions/ton/doc/custom_ton_config.json"
+masterchain_blocks_chunk: 10
+heartbeat_timeout_sec: 10
+ton_client_retries: 100000000000
+ton_client_retries_timeout_msec: 100

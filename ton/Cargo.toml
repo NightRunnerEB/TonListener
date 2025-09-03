@@ -1,0 +1,28 @@
+[package]
+name = "ton-extension"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+async-trait = "0.1.83"
+base64 = "0.21.7"
+config = "0.14"
+derive_more = { version = "1.0.0", features = ["display"] }
+env_logger = "0.11"
+futures-util = "0.3"
+hex = "0.4"
+log = "0.4"
+num-bigint = "0.4.6"
+nacl = "0.5"
+serde = { version = "1.0", features = ["derive"] }
+thiserror = "1.0"
+tokio = { version = "1.36", features = ["full"] }
+tonlib = { version = "0.17.6", features = ["default"] }
+transmitter-common = { path = "../../transmitter-common" }
+ton_liteapi = "0.1.0"
+tokio-stream = "0.1.16"
+wheel_timer = "0.3.1"
+
+[lib]
+crate-type = ["cdylib"]
+name = "ton_extension"
